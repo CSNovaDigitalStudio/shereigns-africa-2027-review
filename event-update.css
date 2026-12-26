@@ -1,0 +1,20 @@
+/* Styling for the new event sections, retaining the recovered theme. */
+.sr-media-section{scroll-margin-top:110px;padding-top:2.5rem;padding-bottom:2.5rem}
+.sr-heading{font-size:clamp(1.7rem,3vw,2.65rem);line-height:1.16;color:var(--foreground);font-weight:500;margin:.7rem 0 1rem}
+.sr-intro{color:var(--muted-strong);line-height:1.75;max-width:50rem;margin:0 0 1.4rem}
+.sr-poster-grid,.sr-photo-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.sr-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sr-media-card{border:1px solid var(--border);border-radius:1.35rem;overflow:hidden;background:#0c0b0e;margin:0;display:grid;place-items:center}
+.sr-media-card a{width:100%;display:block}
+.sr-media-card img{width:100%;height:auto;display:block;object-fit:contain;max-height:660px}
+.sr-photo-grid .sr-media-card img{aspect-ratio:4/3;object-fit:cover}
+.sr-video{margin:1.2rem 0;border:1px solid var(--border);border-radius:1.35rem;overflow:hidden;background:#0c0b0e}
+.sr-video video{display:block;width:100%;height:auto;max-height:600px;object-fit:contain}
+.sr-video figcaption{padding:1rem;color:var(--muted-strong);font-size:.85rem}
+.sr-event-grid{display:grid;gap:1.4rem;align-items:start}
+.sr-cta{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:1rem;min-height:48px;background:linear-gradient(135deg,#f4e4c1,#d2a862,#b27f44);color:#171111;font-size:.8rem;font-weight:650;letter-spacing:.09em;text-transform:uppercase;text-decoration:none}
+.sr-cta:focus-visible,.sr-media-card a:focus-visible{outline:3px solid #f4e4c1;outline-offset:3px}
+#registration-2027 .sr-media-card{max-width:420px} .hero-copy .sr-cta{width:100%}
+.sr-menu-open{pointer-events:auto!important;opacity:1!important}.sr-menu-open #mobile-site-menu{opacity:1!important;transform:translateY(0)!important}
+@media(min-width:768px){.sr-poster-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.sr-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.sr-event-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)} .hero-copy .sr-cta{width:auto}}
+@media(max-width:450px){.sr-photo-grid,.sr-poster-grid{gap:.65rem}.sr-media-card{border-radius:.75rem}}
